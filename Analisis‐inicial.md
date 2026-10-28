@@ -68,3 +68,15 @@ Criterio: importancia para el negocio y dificultad técnica. Esta priorización 
 - **Ambiente:** disrupción climática con la carga más alta (E)
 - **Respuesta:** el sistema agrega capacidad y sigue funcionando (S)
 - **Medida de respuesta:** soporta hasta 3 veces la carga normal (S) manteniendo 800 ms en web (E) y 5 minutos de actualización (E)
+
+## Diagrama de contexto
+
+```mermaid
+flowchart LR
+  V["Viajero (web y móvil)"] -->|consulta y edita reservas| T["Trotamundos"]
+  T -->|lee mails de viaje| M["Proveedores de correo"]
+  P["Aerolíneas, hoteles y rentadoras"] -->|reservas, cambios y cancelaciones| T
+  T -->|deriva problemas| A["Agencia de viajes preferida"]
+  T -->|comparte itinerarios| R["Redes sociales y personas designadas"]
+  T -->|datos de viajes| D["Equipo de datos"]
+```
