@@ -80,3 +80,28 @@ flowchart LR
   T -->|comparte itinerarios| R["Redes sociales y personas designadas"]
   T -->|datos de viajes| D["Equipo de datos"]
 ```
+
+## Drivers adicionales
+
+(E) = viene del enunciado. (S) = supuesto o decisión nuestra.
+
+**Propósito del diseño:** diseñar la arquitectura de un sistema nuevo y construir un prototipo acotado que demuestre su viabilidad (E).
+
+**Tipo de sistema:** greenfield, es decir, un sistema nuevo sin sistema previo (E).
+
+### Requerimientos funcionales primarios
+Son los que más influyen en la arquitectura (S):
+- RF-1 Procesamiento de correo: el volumen de mails condiciona la escalabilidad.
+- RF-3 Integración con terceros: condiciona la interoperabilidad y los tiempos de actualización.
+- RF-5 Ciclo de vida del viaje: define el modelo de datos central.
+- RF-7 Analítica de datos: las consultas pesadas compiten con la operación del panel.
+
+### Restricciones
+- CON-1: la integración con aerolíneas, hoteles y rentadoras se hace solo por APIs estándar (E).
+- CON-2: la arquitectura se documenta con Wiki, ADRs en formato MADR y vistas arquitectónicas (E).
+- CON-3: el prototipo cubre solo RF-1 y RF-5 (S).
+
+### Concerns
+- CRN-1: establecer la estructura general inicial del sistema (S).
+- CRN-2: separar la analítica pesada (RF-7) de la operación del panel (S).
+- CRN-3: proteger los datos personales y el acceso a los mails en todo el sistema (S).
