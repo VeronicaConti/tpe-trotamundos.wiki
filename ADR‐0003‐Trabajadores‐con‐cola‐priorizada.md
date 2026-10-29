@@ -4,7 +4,7 @@
 * Fecha: 2026-10-28
 * Decisores: Grupo 13
 * Drivers relacionados: QA-3, QA-5
-* Iteración: [[Iteracion-2]]
+* Iteración: [Iteración 2](Iteracion-2)
 
 ## Contexto y planteo del problema
 Hay que procesar los mails y cambios de millones de usuarios sin superar los 5 minutos de actualización, incluso en los picos. ¿Cómo procesar el volumen?
