@@ -4,7 +4,7 @@
 * Fecha: 2026-10-28
 * Decisores: Grupo 13
 * Drivers relacionados: QA-5, QA-8, CRN-1, CRN-2
-* Iteración: [[Iteracion-1]]
+* Iteración: [Iteración 1](Iteracion-1)
 
 ## Contexto y planteo del problema
 Trotamundos debe soportar 2 millones de usuarios activos por semana con picos impredecibles por disrupciones de viaje, y debe poder sumar nuevos medios de transporte. Las consultas analíticas pesadas no deben afectar al panel. ¿Cómo estructurar el sistema?
