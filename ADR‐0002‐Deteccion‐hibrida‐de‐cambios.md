@@ -4,7 +4,7 @@
 * Fecha: 2026-10-28
 * Decisores: Grupo 13
 * Drivers relacionados: QA-3, QA-7, QA-6
-* Iteración: [Iteración 2](Iteracion-2)
+* Iteración: Iteración 2 (página Iteracion-2 de esta Wiki)
 
 ## Contexto y planteo del problema
 Un cambio informado por una fuente externa debe verse en el panel en 5 minutos como máximo. Los proveedores no son uniformes: algunos ofrecen avisos y otros no. ¿Cómo detectar los cambios a tiempo?
