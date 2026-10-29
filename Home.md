@@ -14,6 +14,7 @@ Integrantes: Verónica Conti y Nicolás Lapenta.
 | Iteracion-3 | Disponibilidad y multi-región: despliegue activo-activo y replicación |
 | Iteracion-4 | Latencia, seguridad y analítica: caché, clientes, acceso a mails y almacén analítico |
 | ADR-0001 a ADR-0009 | Decisiones arquitectónicas en formato MADR |
+| Prototipo | Alcance del prototipo, trazabilidad con la arquitectura y cómo ejecutarlo |
 
 ## Trazabilidad: atributo, iteración y ADR
 
